@@ -365,4 +365,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
