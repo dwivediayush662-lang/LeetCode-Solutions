@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0079-word-search) |
+| [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+| [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -190,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Backtracking
@@ -333,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0079-word-search) |
+| [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Segment Tree
 |  |
@@ -378,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -407,4 +413,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
