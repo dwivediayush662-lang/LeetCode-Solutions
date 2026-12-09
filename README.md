@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0238-product-of-array-except-self](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0274-h-index) |
 | [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [2256-minimum-average-difference](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Combinatorics
