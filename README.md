@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1201-ugly-number-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 ## Recursion
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0274-h-index](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0274-h-index) |
+| [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+| [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -416,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1357-apply-discount-every-n-orders](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Number Theory
 |  |
@@ -466,4 +470,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0274-h-index) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
