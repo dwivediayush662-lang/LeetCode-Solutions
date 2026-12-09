@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0274-h-index](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0274-h-index](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -460,4 +462,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
