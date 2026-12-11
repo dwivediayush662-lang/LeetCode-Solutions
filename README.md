@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0086-partition-list) |
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
