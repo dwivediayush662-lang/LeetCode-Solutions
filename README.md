@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0135-candy) |
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0274-h-index) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0135-candy) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
