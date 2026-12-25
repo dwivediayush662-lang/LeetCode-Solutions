@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0672-bulb-switcher-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## String Matching
 |  |
 | ------- |
@@ -416,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0079-word-search) |
+| [0672-bulb-switcher-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -505,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
