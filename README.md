@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [1406-stone-game-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1406-stone-game-iii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0672-bulb-switcher-ii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+| [1406-stone-game-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1406-stone-game-iii) |
 | [3360-stone-removal-game](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1202-smallest-string-with-swaps](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1406-stone-game-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1406-stone-game-iii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -575,4 +578,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Minimax
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1406-stone-game-iii) |
+## Game Theory
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1406-stone-game-iii) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/dwivediayush662-lang/LeetCode-Solutions/tree/master/1406-stone-game-iii) |
 <!---LeetCode Topics End-->
